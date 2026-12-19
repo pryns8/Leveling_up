@@ -1,0 +1,58 @@
+Preparing to get in 0.01% Engineer
+https://excalidraw.com/#json=_r5cS3qAVBbW22G8a1CUF,DjkyTcCEAe5I8LajbLul4A
+
+Web
+AIML
+Devops
+Web3
+
+- HTML [Done]
+- CSS [Done]
+- JavaScript [Done]
+- Tailwind
+- React
+- Java
+- Spring Boot
+- Maven
+- MySQL
+- Redis
+- Elasticsearch
+- OAuth2
+- JWT
+- Postman
+- Swagger
+- Config Server
+- API Gateway
+- Kafka
+- RabbitMQ
+- WebSockets
+- Nginx
+- Gen AI
+- Spring AI
+- Claude Code
+- Ollama
+- ChromaDB
+- RAG
+- MCP
+- AI Agents
+- Multimodal AI
+- Git
+- GitHub
+- Linux
+- Docker
+- Kubernetes
+- Jenkins
+- AWS
+- Vercel
+- Heroku
+- Hostinger
+- JUnit 5
+- Mockito
+- JMeter
+- SonarQube
+- Prometheus
+- Grafana
+- Zipkin
+- Logstash
+- Kibana
+- New Relic
